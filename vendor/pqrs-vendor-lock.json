@@ -1,6 +1,6 @@
 [
-  "nod",
   "pqrs_dispatcher",
   "pqrs_osx_autorelease_pool",
+  "pqrs_signal_slot",
   "ut"
 ]
